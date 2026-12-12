@@ -55,6 +55,6 @@ Windows support is experimental and may contain bugs.
 
 <img width="1470" height="923" alt="Ekran Resmi 2026-12-12 11 33 42" src="https://github.com/user-attachments/assets/a1b99360-2ced-47f2-a7c5-d5a7c67aa621" />
 <img width="1292" height="904" alt="Ekran Resmi 2026-12-12 11 33 23" src="https://github.com/user-attachments/assets/13c0d84a-0d79-486f-8649-871f56e72766" />
-
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/b8ac7c27-dc52-45cf-aca4-ba605ba8f7d2" />
 
 
