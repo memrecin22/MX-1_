@@ -51,3 +51,10 @@ Windows support is experimental and may contain bugs.
 **Creator & Developer:** Emre
 
 **AI Development Assistance:** OpenAI ChatGPT
+
+
+<img width="1470" height="923" alt="Ekran Resmi 2026-12-12 11 33 42" src="https://github.com/user-attachments/assets/a1b99360-2ced-47f2-a7c5-d5a7c67aa621" />
+<img width="1292" height="904" alt="Ekran Resmi 2026-12-12 11 33 23" src="https://github.com/user-attachments/assets/13c0d84a-0d79-486f-8649-871f56e72766" />
+
+
+
