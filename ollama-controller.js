@@ -41,5 +41,15 @@ async function diagnoseOllama() {
     process.exitCode = 1;
   }
 }
+// Display available Ollama models
+async function getAvailableModels() {
+  const response = await fetch(`${OLLAMA_HOST}/api/tags`);
+  if (!response.ok) throw new Error("Failed to retrieve models.");
+
+  const data = await response.json();
+  return data.models || [];
+}
+
+// Export controller utilities
 
 diagnoseOllama();
