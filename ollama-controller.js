@@ -1,4 +1,22 @@
+/*
+MX-1 1.0 — Personal Intelligence Workspace
+Ollama Controller & Diagnostics
 
+PURPOSE:
+This JavaScript utility is designed to check and inspect the
+local Ollama service used by MX-1.
+
+CHECKS:
+- Ollama API connection
+- Installed model list
+- Model names and sizes
+- Server availability
+
+REFERENCE:
+Main MX-1 application:
+MX-1-1.0-GoogleHome-Web.py
+
+*/
 const OLLAMA_HOST =
   process.env.OLLAMA_HOST || "http://127.0.0.1:11434";
 
